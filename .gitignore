@@ -1,0 +1,21 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local exports and caches
+*.tmp
+~$*.xlsx
+~$*.xlsm
+*.log
